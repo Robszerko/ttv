@@ -1,6 +1,6 @@
 {
-  "versionName": "0.7.1",
-  "versionCode": 17,
+  "versionName": "0.7.0",
+  "versionCode": 16,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Távirányító: Fel = műsorsáv, OK = szünet/indítás, Le = műsorújság, Bal/Jobb = tekerés. Visszanézőből folyamatos műsorfolyam falióra szerint, műsorhatáron automatikus továbbfűzés az élőig. Műsorváltáskor 20 másodperces Következik-sáv TTV logóval."
+  "notes": "Minőség alapból a legjobb, FullHD-kéréssel; állítható 1080p/720p/480p/360p. Frissítés az appban. Új alsó műsorsáv."
 }
