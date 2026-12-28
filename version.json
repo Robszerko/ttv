@@ -1,6 +1,6 @@
 {
-  "versionName": "0.7.3",
-  "versionCode": 19,
+  "versionName": "0.8.0",
+  "versionCode": 20,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Folytatás tizedpontosan: visszanézőből és felvételből kilépve az app megjegyezi, hol jártál, a kezdőlapon Folytatás kártyáról ugyanonnan indul. Kedvenceim menüpont: műsor kedvencbe tehető műsorújságból és lejátszás közben. Vissza gombbal a műsorújság pontosan oda tér vissza, ahonnan a műsort indítottad. Visszanézőben az előző műsorba is vissza lehet tekerni. Műsorváltáskor egysoros Következik-sáv. Gyorsabb csatornaváltás és indítás."
+  "notes": "Teljesen új, profi arculat: mély navy-bordó háttér arany hangsúlyokkal, nagy hero műsor, képes Folytatás-kártyák, átlátható csatornalista. Visszanézés 4 napra vissza is megkísérelhető, a téves „nem elérhető” jelzések megszűntek. Kedvenc törlésekor a folytatási pozíció is törlődik, a kedvenc addig marad, amíg nem törlöd. Gyorsabb csatornaváltás és visszanéző-indítás. Távirányító EPG gombjára csatorna-oszlopos EPG rács nyílik napváltással (−4 nap…Holnap) és görgetéssel."
 }
