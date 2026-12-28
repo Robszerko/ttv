@@ -1,6 +1,6 @@
 {
-  "versionName": "0.7.2",
-  "versionCode": 18,
+  "versionName": "0.7.3",
+  "versionCode": 19,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Belépés javítása: a mentett belépés megmarad, elutasításkor egy gombbal újrabelépés. Távirányító: Fel = műsorsáv, OK = szünet/indítás, Le = műsorújság, Bal/Jobb = tekerés. Visszanézőből folyamatos műsorfolyam falióra szerint, műsorváltáskor Következik-sáv TTV logóval."
+  "notes": "Folytatás tizedpontosan: visszanézőből és felvételből kilépve az app megjegyezi, hol jártál, a kezdőlapon Folytatás kártyáról ugyanonnan indul. Kedvenceim menüpont: műsor kedvencbe tehető műsorújságból és lejátszás közben. Vissza gombbal a műsorújság pontosan oda tér vissza, ahonnan a műsort indítottad. Visszanézőben az előző műsorba is vissza lehet tekerni. Műsorváltáskor egysoros Következik-sáv. Gyorsabb csatornaváltás és indítás."
 }
