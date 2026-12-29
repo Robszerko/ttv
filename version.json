@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.3",
-  "versionCode": 23,
+  "versionName": "0.8.4",
+  "versionCode": 24,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Csúszka faliórával: a csúszka elején a műsor kezdő, végén a záró óraidő látszik, középen az aktuális pozíció másodpercre pontosan, valós időben mozogva, visszanézésben és élő adásban is. Műsorhatáron a cím és az idők automatikusan frissülnek. Az előző műsorba Bal gombbal továbbra is vissza lehet tekerni.",
-  "windowsVersionName": "0.1.7",
-  "windowsVersionCode": 8,
-  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.1.7.zip"
+  "notes": "Tekerés után a minőség gyorsan visszaáll a legjobb elérhetőre, nem ragad alacsonyan. A műsorújság már nem idővonalas: oszlopokban olvasható műsorkártyák kezdő–záró idővel, címmel, leírással és „▶ Visszanézhető” / „Nem nézhető vissza” jelöléssel. Induláskor animált TTV betöltőképernyő „TV Csak Neked!” felirattal.",
+  "windowsVersionName": "0.1.8",
+  "windowsVersionCode": 9,
+  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.1.8.zip"
 }
