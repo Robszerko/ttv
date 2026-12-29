@@ -1,9 +1,9 @@
 {
-  "versionName": "0.9.2",
-  "versionCode": 32,
+  "versionName": "0.9.3",
+  "versionCode": 33,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Visszanéző indítása nem akadhat el némán (pl. Arena4): OK/kattintásra azonnal megjelenik az „Indítás” sáv a csatornával, műsorral és szakasszal, minden lépésnek időkorlátja van, elakadásnál az app magától helyreáll (eredeti manifest, előgörgetés nélküli kezdés, friss munkamenet, 468/469-létra), végül egyértelmű magyar hibaüzenet jön OK-val újrapróbálhatóan — az előző adás nem megy tovább csendben, csak Vissza/bezárás után folytatódik. A műsorújság és a lejátszó közötti csatornaazonosítás is javítva (duplikált állomásoknál sem másik csatorna indul). Részletek a Fejlesztői módban, „Indítás” szakaszban.",
-  "windowsVersionName": "0.2.6",
-  "windowsVersionCode": 17,
-  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.6.zip"
+  "notes": "Automatikus felbontás nem indul többé a legrosszabb minőséggel: erős eszközön 1920×1080 (FullHD), közepes és gyenge eszközön legalább 1280×720 az induló felbontás, csak nagyon gyenge eszközön (nincs hardveres 720p dekóder) 854×480. Stabil lejátszás után közepes eszközön óvatosan emelkedik a legjobb felé, akadásnál fokozatosan csökken, majd magától visszaemel. A jelvény a tényleges felbontást mutatja, a kézi felbontás rögzítése változatlan. Az eszközprofil és az induló felbontás oka a Fejlesztői módban látható.",
+  "windowsVersionName": "0.2.7",
+  "windowsVersionCode": 18,
+  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.7.zip"
 }
