@@ -1,9 +1,9 @@
 {
-  "versionName": "0.9.0",
-  "versionCode": 30,
+  "versionName": "0.9.1",
+  "versionCode": 31,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Tisztább felület és simább 720p: a felbontás-figyelmeztetés és a műsorújság súgószövegei kikerültek, felbontást a lejátszóban lehet állítani (Automatikus, 1920×1080, 1280×720, 854×480, 640×360; kézi választás tényleg arra áll be és ott marad). Gyenge eszközön az 1280×720 lejátszás optimalizálva: nagyobb időtartalék, könnyebb sávválasztás, kevesebb háttérterhelés. Engedélyezett csatornán a 3 napon belüli műsor egyértelműen „▶ Visszanézhető” jelölést kap.",
-  "windowsVersionName": "0.2.4",
-  "windowsVersionCode": 15,
-  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.4.zip"
+  "notes": "Felbontás-választó a lejátszó vezérlősorába építve (kompakt gomb az aktuális felbontással, OK-ra kis választó: Automatikus, 1920×1080, 1280×720, 854×480, 640×360 — külön csík nélkül; kézi választás tényleg arra áll be és ott marad). Hibaüzenetek nem ragadnak be: idő után eltűnnek, sikeres lejátszáskor azonnal törlődnek, Vissza gombbal bezárhatók. Átmeneti elutasításnál (pl. HTTP 468) az app előbb magától helyreáll (munkamenet-zárás, újraregisztrálás, tokenfrissítés, újrapróbálás), és nem állítja tévesen, hogy a műsor nem nézhető vissza.",
+  "windowsVersionName": "0.2.5",
+  "windowsVersionCode": 16,
+  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.5.zip"
 }
