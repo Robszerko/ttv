@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.5",
-  "versionCode": 25,
+  "versionName": "0.8.6",
+  "versionCode": 26,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Visszanézés és tekerés falióra-tűpontossággal: a műsor az EPG-ben szereplő óraidőre indul, csúszka kezdő/záró/aktuális idővel másodpercre pontosan. Folytatás törölhető a kártyán ✕ gombbal vagy hosszú OK-val. Diagnosztika rejtve: TTV logóra 5 OK nyitja a Fejlesztői módot belépéssel. Betöltőképernyő hosszabb. Műsorújságban nap elején/végén továbbgörgetve automatikus napváltás jelzéssel.",
-  "windowsVersionName": "0.1.9",
-  "windowsVersionCode": 10,
-  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.1.9.zip"
+  "notes": "Visszanézés időalap-javítás: statikus manifestnél is a szegmensek tényleges óraidőpontjából kalibrálunk, így a műsor pontosan a kiírt kezdésre indul (pl. Híradó 18:00:00), a csúszka és a tekerés is ehhez igazodik. Műsorújságban az infópanel csak OK-ra/kattintásra jelenik meg. Felvételeim: bővített Record&GO keresés és őszinte jelzés, részletek a Fejlesztői módban (TTV logóra 5× OK). Hálózati újrapróbálások, gyenge TV-n simább lejátszás.",
+  "windowsVersionName": "0.2.0",
+  "windowsVersionCode": 11,
+  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.0.zip"
 }
