@@ -2,5 +2,8 @@
   "versionName": "0.8.2",
   "versionCode": 22,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Akadásjavítás és falióra-pontosság: nagyobb lejátszási tartalék és nyugodtabb minőségváltás, hogy az adás ne fagyjon meg, az indulás továbbra is gyors. A visszanéző pozíciója most a manifest tényleges időzítéséhez és a szerver órájához kalibrálódik, így az alsó sáv óraidő-kijelzése, a tekerés és a folytatás tűpontosan a faliórához igazodik."
+  "notes": "Akadásjavítás és falióra-pontosság: nagyobb lejátszási tartalék és nyugodtabb minőségváltás, hogy az adás ne fagyjon meg, az indulás továbbra is gyors. A visszanéző pozíciója most a manifest tényleges időzítéséhez és a szerver órájához kalibrálódik, így az alsó sáv óraidő-kijelzése, a tekerés és a folytatás tűpontosan a faliórához igazodik.",
+  "windowsVersionName": "0.1.0",
+  "windowsVersionCode": 1,
+  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.1.0.zip"
 }
