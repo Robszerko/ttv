@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.7",
-  "versionCode": 27,
+  "versionName": "0.8.8",
+  "versionCode": 28,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Műsorújság felugró panel kicsi ✕ gombbal zárható (Vissza is zárja). Felvételeim kikerült Robi döntésére, a visszanézés marad teljes értékűen. Eszközérzékelés: a kód felméri a TV erejét (dekóder, magok, memória, kijelző) — erős eszközön 1920×1080 FullHD alapból, gyengébb eszközön legfeljebb HD szint akadásmentesen, kézi minőségválasztással felülírható; részletek a Fejlesztői módban (TTV logóra 5× OK). Vajpuha futás gyenge eszközön is.",
-  "windowsVersionName": "0.2.1",
-  "windowsVersionCode": 12,
-  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.1.zip"
+  "notes": "Automatikus minőség: alapból a legjobb felbontás (erős eszközön 1920×1080), ha kicsit is akad, a felbontás magától fokozatosan csökken, amíg a kép sima nem lesz, stabil lejátszás után pedig óvatosan visszaemelkedik a legjobb felé; kézi minőségválasztás továbbra is felülírja. Őszinte visszanézhetőségi jelölés a műsorújságban: „▶ Visszanézhető” csak biztos esetben, bizonytalan jelölésnél „▶ Megkísérelhető”, egyébként „Nem nézhető vissza” — megpróbálni ilyenkor is lehet; élő műsornál „● Élő”, jövőbelinél a kezdési idő látszik.",
+  "windowsVersionName": "0.2.2",
+  "windowsVersionCode": 13,
+  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.2.zip"
 }
