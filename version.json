@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.4",
-  "versionCode": 24,
+  "versionName": "0.8.5",
+  "versionCode": 25,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Tekerés után a minőség gyorsan visszaáll a legjobb elérhetőre, nem ragad alacsonyan. A műsorújság már nem idővonalas: oszlopokban olvasható műsorkártyák kezdő–záró idővel, címmel, leírással és „▶ Visszanézhető” / „Nem nézhető vissza” jelöléssel. Induláskor animált TTV betöltőképernyő „TV Csak Neked!” felirattal.",
-  "windowsVersionName": "0.1.8",
-  "windowsVersionCode": 9,
-  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.1.8.zip"
+  "notes": "Visszanézés és tekerés falióra-tűpontossággal: a műsor az EPG-ben szereplő óraidőre indul, csúszka kezdő/záró/aktuális idővel másodpercre pontosan. Folytatás törölhető a kártyán ✕ gombbal vagy hosszú OK-val. Diagnosztika rejtve: TTV logóra 5 OK nyitja a Fejlesztői módot belépéssel. Betöltőképernyő hosszabb. Műsorújságban nap elején/végén továbbgörgetve automatikus napváltás jelzéssel.",
+  "windowsVersionName": "0.1.9",
+  "windowsVersionCode": 10,
+  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.1.9.zip"
 }
