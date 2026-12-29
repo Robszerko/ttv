@@ -1,6 +1,6 @@
 {
-  "versionName": "0.8.1",
-  "versionCode": 21,
+  "versionName": "0.8.2",
+  "versionCode": 22,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Felület-újjáépítés: a 0.8.0 kilógó, rendezetlen felülete helyett minden képernyőn felső menüsor (Kezdőlap, Élő TV, Műsorújság, Kedvenceim, Felvételeim, Minőség, Frissítés, Be/Kilépés, óra), minden belefér a képernyőbe, az élő csatornalista OK gombbal azonnal indul. Új oszlopos műsorújság: csatornák oszlopokban, műsorok függőlegesen, arany most-vonal, napok −3 nap…Ma…Holnap (a −4 nap törölve, a szolgáltató 3 nap visszanézést ad). Lejátszó a jóváhagyott kép szerint: felső ÉLŐ sáv, vezérlőgombok, üveg műsorsáv csúszkával. Minden korábbi funkció megmaradt: folytatás, kedvencek, felvételek, gyors váltás."
+  "notes": "Akadásjavítás és falióra-pontosság: nagyobb lejátszási tartalék és nyugodtabb minőségváltás, hogy az adás ne fagyjon meg, az indulás továbbra is gyors. A visszanéző pozíciója most a manifest tényleges időzítéséhez és a szerver órájához kalibrálódik, így az alsó sáv óraidő-kijelzése, a tekerés és a folytatás tűpontosan a faliórához igazodik."
 }
