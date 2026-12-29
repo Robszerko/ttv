@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.2",
-  "versionCode": 22,
+  "versionName": "0.8.3",
+  "versionCode": 23,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Akadásjavítás és falióra-pontosság: nagyobb lejátszási tartalék és nyugodtabb minőségváltás, hogy az adás ne fagyjon meg, az indulás továbbra is gyors. A visszanéző pozíciója most a manifest tényleges időzítéséhez és a szerver órájához kalibrálódik, így az alsó sáv óraidő-kijelzése, a tekerés és a folytatás tűpontosan a faliórához igazodik.",
-  "windowsVersionName": "0.1.6",
-  "windowsVersionCode": 7,
-  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.1.6.zip"
+  "notes": "Csúszka faliórával: a csúszka elején a műsor kezdő, végén a záró óraidő látszik, középen az aktuális pozíció másodpercre pontosan, valós időben mozogva, visszanézésben és élő adásban is. Műsorhatáron a cím és az idők automatikusan frissülnek. Az előző műsorba Bal gombbal továbbra is vissza lehet tekerni.",
+  "windowsVersionName": "0.1.7",
+  "windowsVersionCode": 8,
+  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.1.7.zip"
 }
