@@ -1,9 +1,9 @@
 {
-  "versionName": "0.9.1",
-  "versionCode": 31,
+  "versionName": "0.9.2",
+  "versionCode": 32,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Felbontás-választó a lejátszó vezérlősorába építve (kompakt gomb az aktuális felbontással, OK-ra kis választó: Automatikus, 1920×1080, 1280×720, 854×480, 640×360 — külön csík nélkül; kézi választás tényleg arra áll be és ott marad). Hibaüzenetek nem ragadnak be: idő után eltűnnek, sikeres lejátszáskor azonnal törlődnek, Vissza gombbal bezárhatók. Átmeneti elutasításnál (pl. HTTP 468) az app előbb magától helyreáll (munkamenet-zárás, újraregisztrálás, tokenfrissítés, újrapróbálás), és nem állítja tévesen, hogy a műsor nem nézhető vissza.",
-  "windowsVersionName": "0.2.5",
-  "windowsVersionCode": 16,
-  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.5.zip"
+  "notes": "Visszanéző indítása nem akadhat el némán (pl. Arena4): OK/kattintásra azonnal megjelenik az „Indítás” sáv a csatornával, műsorral és szakasszal, minden lépésnek időkorlátja van, elakadásnál az app magától helyreáll (eredeti manifest, előgörgetés nélküli kezdés, friss munkamenet, 468/469-létra), végül egyértelmű magyar hibaüzenet jön OK-val újrapróbálhatóan — az előző adás nem megy tovább csendben, csak Vissza/bezárás után folytatódik. A műsorújság és a lejátszó közötti csatornaazonosítás is javítva (duplikált állomásoknál sem másik csatorna indul). Részletek a Fejlesztői módban, „Indítás” szakaszban.",
+  "windowsVersionName": "0.2.6",
+  "windowsVersionCode": 17,
+  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.6.zip"
 }
