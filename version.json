@@ -1,9 +1,1 @@
-{
-  "versionName": "0.9.3",
-  "versionCode": 33,
-  "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Automatikus felbontás nem indul többé a legrosszabb minőséggel: erős eszközön 1920×1080 (FullHD), közepes és gyenge eszközön legalább 1280×720 az induló felbontás, csak nagyon gyenge eszközön (nincs hardveres 720p dekóder) 854×480. Stabil lejátszás után közepes eszközön óvatosan emelkedik a legjobb felé, akadásnál fokozatosan csökken, majd magától visszaemel. A jelvény a tényleges felbontást mutatja, a kézi felbontás rögzítése változatlan. Az eszközprofil és az induló felbontás oka a Fejlesztői módban látható.",
-  "windowsVersionName": "0.2.7",
-  "windowsVersionCode": 18,
-  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.7.zip"
-}
+{"apkUrl":"https://robszerko.github.io/ttv/ttv.apk","notes":"Arculati csiszolás: új profi kezdőlap kiemelt élő műsorral, Folytatás, Kedvenceim, Most megy, Következik hamarosan és Népszerű csatornák sorokkal, az Élő TV továbbra is csatornalista. Magenta helyett mély navy, cián és arany színvilág minden felületen, a felesleges magyarázó szövegek kikerültek, a verziószám a Kilépés gomb mellett látható. A technikai működés változatlan: belépés, műsorújság, falióra-pontos visszanézés, folytatás, kedvencek és felbontás-választás a lejátszóban.","versionCode":34,"versionName":"0.9.4","windowsUrl":"https://robszerko.github.io/ttv/TTV-Windows-0.2.8.zip","windowsVersionCode":19,"windowsVersionName":"0.2.8"}
