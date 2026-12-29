@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.9",
-  "versionCode": 29,
+  "versionName": "0.9.0",
+  "versionCode": 30,
   "apkUrl": "https://robszerko.github.io/ttv/ttv.apk",
-  "notes": "Kézi felbontás teljesen bekötve: a Felbontás menüben (felső menü és lejátszó vezérlők) választható Automatikus, 1920×1080, 1280×720, 854×480 és 640×360. Kézi választásnál az adás tényleg a választott felbontásra áll be és ott marad — csatornaváltás, tekerés és újraindítás után is —, magától nem állítjuk át; ha a kért felbontás egy csatornán nem elérhető, a legközelebbi elérhetőre áll be, jelzéssel. Automatikus módban továbbra is a készülékhez és akadáshoz igazodik, legjobb minőségre törekedve. A választóban figyelemfelhívás: „Ha akad az adás, vedd kicsit lejjebb a felbontást.” Akadáskor kézi módban is finom jelzés és gyors lejjebb-állítási lehetőség jelenik meg.",
-  "windowsVersionName": "0.2.3",
-  "windowsVersionCode": 14,
-  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.3.zip"
+  "notes": "Tisztább felület és simább 720p: a felbontás-figyelmeztetés és a műsorújság súgószövegei kikerültek, felbontást a lejátszóban lehet állítani (Automatikus, 1920×1080, 1280×720, 854×480, 640×360; kézi választás tényleg arra áll be és ott marad). Gyenge eszközön az 1280×720 lejátszás optimalizálva: nagyobb időtartalék, könnyebb sávválasztás, kevesebb háttérterhelés. Engedélyezett csatornán a 3 napon belüli műsor egyértelműen „▶ Visszanézhető” jelölést kap.",
+  "windowsVersionName": "0.2.4",
+  "windowsVersionCode": 15,
+  "windowsUrl": "https://robszerko.github.io/ttv/TTV-Windows-0.2.4.zip"
 }
